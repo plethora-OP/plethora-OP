@@ -5,7 +5,7 @@ wow hello everyone hi!!! this is my first attempt at an "about me" section pleas
 
 ⭑ she/her pronouns. you may use terms like "bro", "dude", or "guy" for me if you want ^o^
 
-⭑ I am a minor. I firmly believe that stating your age online can be dangerous, especially if you're underage. However, it's necessary for me to provide this information as a bare minimum before interacting with anyone at all. If knowing my specific age is extremely important to you, don't even bother; I'm a minor, and that's all you're getting from me.
+⭑ I am a minor. I firmly believe that stating your age online can be dangerous, especially if you're underage. However, it's necessary for me to provide this information as a bare minimum before interacting with anyone at all. If knowing my specific age is extremely important to you, don't bother; I'm a minor, and that's all you're getting from me. (though hypothetically i may tell you my age if we are friends. if we are close friends there is no harm done!!! hooray hooray!)
 
 ⭑ pro-, com-, and darkshippers DNI please! I want nothing to do with that sort of thing.
 
